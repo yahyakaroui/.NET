@@ -10,7 +10,8 @@ namespace AM.ApplicationCore.Services
     {
         public static string UpperFullName(this Passenger p)
         {
-            return $"{p.FirstName.ToUpper()} {p.LastName.ToUpper()}";
+            return $"{char.ToUpper(p.FirstName[0]) + p.FirstName.Substring(1)} " +
+                   $"{char.ToUpper(p.LastName[0]) + p.LastName.Substring(1)}";
         }
     }
 }

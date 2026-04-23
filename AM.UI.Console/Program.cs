@@ -148,8 +148,8 @@ service.GetFlights("EffectiveArrival", "2022-01-01");*/
 // =============================
 // 1️⃣ GetFlightDates LINQ
 // =============================
-Console.WriteLine("\n=== GetFlightDates LINQ (Paris) ===");
-var dates = service.GetFlightDatesLinq("Paris");
+Console.WriteLine("\n=== GetFlightDates LINQ (Madrid) ===");
+var dates = service.GetFlightDatesLinq("Madrid");
 
 foreach (var d in dates)
 {

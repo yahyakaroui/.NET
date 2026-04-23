@@ -9,3 +9,4 @@ D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\ne
 D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\refint\AM.ApplicationCore.dll
 D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.pdb
 D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\ref\AM.ApplicationCore.dll
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.sourcelink.json

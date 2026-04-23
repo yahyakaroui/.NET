@@ -16,3 +16,4 @@ D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.UI.Console\obj\Debug\net10.0
 D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.UI.Console\obj\Debug\net10.0\AM.UI.Console.pdb
 D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.UI.Console\obj\Debug\net10.0\AM.UI.Console.genruntimeconfig.cache
 D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.UI.Console\obj\Debug\net10.0\ref\AM.UI.Console.dll
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.UI.Console\obj\Debug\net10.0\AM.UI.Console.sourcelink.json

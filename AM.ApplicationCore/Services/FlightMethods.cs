@@ -117,12 +117,34 @@ namespace AM.ApplicationCore.Services
                 Console.WriteLine("No flights found");
             }
         }
+        /*
+        public List<DateTime> GetFlightDatesLinq(string destination)
+        {
+            return Flights
+                .Where(f => f.Destination == destination)
+                .Select(f => f.FlightDate)
+                .ToList();
+        }*/
+
         public List<DateTime> GetFlightDatesLinq(string destination)
         {
             return (from f in Flights
                     where f.Destination == destination
                     select f.FlightDate).ToList();
         }
+        /*
+
+        public void ShowFlightDetails(Plane plane)
+        {
+            var req = Flights
+                .Where(f => f.Plane == plane)
+                .Select(f => new { f.FlightDate, f.Destination });
+
+            foreach (var item in req)
+            {
+                Console.WriteLine($"{item.FlightDate} - {item.Destination}");
+            }
+        }*/
         public void ShowFlightDetails(Plane plane)
         {
             var result = from f in Flights
@@ -134,6 +156,13 @@ namespace AM.ApplicationCore.Services
                 Console.WriteLine($"{item.FlightDate} - {item.Destination}");
             }
         }
+        /*
+        public int ProgrammedFlightNumber(DateTime startDate)
+        {
+            return Flights.Count(f =>
+                f.FlightDate >= startDate &&
+                f.FlightDate < startDate.AddDays(7));
+        }*/
         public int ProgrammedFlightNumber(DateTime startDate)
         {
             DateTime endDate = startDate.AddDays(7);
@@ -141,25 +170,56 @@ namespace AM.ApplicationCore.Services
             return (from f in Flights
                     where f.FlightDate >= startDate && f.FlightDate <= endDate
                     select f).Count();
-        }
+        }/*
+        public double DurationAverage(string destination)
+        {
+            return Flights
+                .Where(f => f.Destination == destination)
+                .Average(f => f.EstimatedDuration);
+        }*/
         public double DurationAverage(string destination)
         {
             return (from f in Flights
                     where f.Destination == destination
                     select f.EstimatedDuration).Average();
         }
+        /*
+        public List<Flight> OrderedDurationFlights()
+        {
+            return Flights
+                .OrderByDescending(f => f.EstimatedDuration)
+                .ToList();
+        }*/
         public List<Flight> OrderedDurationFlights()
         {
             return (from f in Flights
                     orderby f.EstimatedDuration descending
                     select f).ToList();
         }
+
+        /*
+        public Flight? LongestFlight()
+        {
+            return Flights
+                .OrderByDescending(f => f.EstimatedDuration)
+                .FirstOrDefault();
+        }*/
         public Flight LongestFlight()
         {
             return (from f in Flights
                     orderby f.EstimatedDuration descending
                     select f).First();
         }
+
+        /*
+        public List<Traveller> SeniorTravellers(Flight flight)
+        {
+            return flight.Passengers
+                .OfType<Traveller>()
+                .OrderBy(t => t.BirthDate)
+                .Take(3)
+                .ToList();
+        }*/
         public List<Traveller> SeniorTravellers(Flight flight)
         {
             return (from p in flight.Passengers
@@ -167,6 +227,21 @@ namespace AM.ApplicationCore.Services
                     orderby p.BirthDate
                     select (Traveller)p).Take(3).ToList();
         }
+        /*
+        public void DestinationGroupedFlights()
+        {
+            var req = Flights.GroupBy(f => f.Destination);
+
+            foreach (var g in req)
+            {
+                Console.WriteLine("Destination " + g.Key);
+
+                foreach (var f in g)
+                {
+                    Console.WriteLine("Décollage : " + f.FlightDate);
+                }
+            }
+        }*/
         public void DestinationGroupedFlights()
         {
             var result = from f in Flights
@@ -182,6 +257,16 @@ namespace AM.ApplicationCore.Services
                 }
             }
         }
+        /*
+        public void FlightCountByDestination()
+        {
+            var req = Flights.GroupBy(f => f.Destination);
+
+            foreach (var g in req)
+            {
+                Console.WriteLine($"{g.Key} : {g.Count()} vols");
+            }
+        }*/
         public void FlightCountByDestination()
         {
             var result = from f in Flights
@@ -192,23 +277,46 @@ namespace AM.ApplicationCore.Services
                 Console.WriteLine($"{g.Key} : {g.Count()}");
             }
         }
+        /*
+         public Flight? MostOccupiedFlight()
+        {
+            return Flights
+                .OrderByDescending(f => f.Passengers != null ? f.Passengers.Count : 0)
+                .FirstOrDefault();
+        }*/
         public Flight MostOccupiedFlight()
         {
-            return (from f in Flights
-                    orderby f.Passengers.Count descending
-                    select f).First();
+            return Flights
+                .Where(f => f.Passengers != null) 
+                .OrderByDescending(f => f.Passengers.Count)
+                .First();
         }
+        /*
+         public List<string> GetDestinations()
+        {
+            return Flights
+                .Select(f => f.Destination)
+                .Distinct()
+                .ToList();
+        }*/
 
         public List<string> GetDestinations()
         {
             return (from f in Flights
                     select f.Destination).Distinct().ToList();
         }
+        /*
+        public bool ExistsParisFlight()
+        {
+            return Flights.Any(f => f.Destination == "Paris");
+        }*/
         public bool ExistsParisFlight()
         {
             return (from f in Flights
                     where f.Destination == "Paris"
                     select f).Any();
         }
+       
+ 
     }
 }
