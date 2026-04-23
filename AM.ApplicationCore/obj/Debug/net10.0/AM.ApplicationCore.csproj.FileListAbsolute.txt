@@ -1,0 +1,11 @@
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\bin\Debug\net10.0\AM.ApplicationCore.deps.json
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\bin\Debug\net10.0\AM.ApplicationCore.dll
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\bin\Debug\net10.0\AM.ApplicationCore.pdb
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.GeneratedMSBuildEditorConfig.editorconfig
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.AssemblyInfoInputs.cache
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.AssemblyInfo.cs
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.csproj.CoreCompileInputs.cache
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.dll
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\refint\AM.ApplicationCore.dll
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\AM.ApplicationCore.pdb
+D:\4_TWIN_2\S2\.NET\AirportManagementYahyaKaroui\AM.ApplicationCore\obj\Debug\net10.0\ref\AM.ApplicationCore.dll
